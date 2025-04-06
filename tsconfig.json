@@ -14,7 +14,7 @@
     "noUnusedParameters": true,
     "noImplicitReturns": true,
     "skipLibCheck": true,
-    "types": ["node"]
+    "types": ["cypress", "node"]
   },
-  "include": ["**/*.ts"]
+  "include": ["cypress/**/*.ts"]
 }
