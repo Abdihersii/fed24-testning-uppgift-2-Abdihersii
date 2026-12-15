@@ -1,14 +1,23 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/7yhrnRsZ)
-# FED24 Testning - Inlämningsuppgift 2
+# Browser E2E Testing with Cypress
 
-E2E-testing med Cypress.
+An educational end-to-end testing project from the Testing course at Medieinstitutet.
 
-## Instruktioner
+## Tooling
 
-1. Klona detta repo
-2. Gå in i mappen
-3. Kör `npm install`
-4. Installera Cypress och konfigurera det
-5. Skapa tester enligt kravspecifikationen
-6. Kör testerna och verifiera att de fungerar
-7. Skicka in länk till GitHub-repot
+Cypress, TypeScript, ESLint and type-coverage.
+
+## Run locally
+
+```bash
+npm install
+npx cypress open
+```
+
+Use the application's configured target and prerequisites when running browser tests. For headless execution:
+
+```bash
+npx cypress run
+npm run check
+```
+
+The original assignment focuses on creating and verifying browser-level tests against the provided requirements. This repository is a coursework example, not a claim of exhaustive application coverage.
